@@ -1,0 +1,6 @@
+{
+  "name": "Dewole's HR",
+  "description": "African-founded, internationally minded talent advisory, creative recruitment, and heritage leather goods house.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
